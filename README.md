@@ -1,0 +1,1 @@
+This repository houses the code and data necessary for extending the research originally done in Will Wilkinson's paper for the Niskanen Center: The Density Divide. The goal of this effort is to follow the same methods and see if the half-decade and 2 elections since its publication supports or detracts from his core claims
